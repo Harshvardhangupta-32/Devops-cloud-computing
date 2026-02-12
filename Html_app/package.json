@@ -1,0 +1,11 @@
+{
+  "name": "html-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app to serve HTML",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
